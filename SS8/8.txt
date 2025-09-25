@@ -1,0 +1,33 @@
+1. Cài đặt
+
+Tải Unikey từ trang chính thức.
+
+Chọn phiên bản phù hợp (32-bit hoặc 64-bit) theo hệ điều hành Windows.
+
+Cài đặt và mở chương trình.
+
+Thiết lập:
+
+Bảng mã: Unicode.
+
+Kiểu gõ: Telex hoặc VNI.
+
+2. Thực hành sử dụng
+
+Chuyển đổi ngôn ngữ:
+
+Dùng tổ hợp phím Ctrl + Shift hoặc nhấn vào biểu tượng E/V trên thanh Taskbar.
+
+“E” = English (tiếng Anh), “V” = Vietnamese (tiếng Việt).
+
+3. Lời khuyên
+
+Telex: phù hợp cho đa số người dùng, gõ nhanh, phổ biến.
+
+VNI: phù hợp với người quen dùng số thay cho dấu.
+
+Nên chọn Telex nếu công việc thường xuyên nhập liệu văn bản.
+
+4. Kết luận
+
+Unikey là công cụ gọn nhẹ, dễ sử dụng, giúp gõ tiếng Việt hiệu quả. Việc lựa chọn kiểu gõ phụ thuộc thói quen và nhu cầu cá nhân.

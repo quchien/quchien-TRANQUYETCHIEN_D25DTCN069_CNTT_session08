@@ -1,0 +1,27 @@
+1. Thực hành
+
+Nén cùng một thư mục bằng: .zip, .rar, .7z (dùng WinRAR/7-Zip).
+
+Ghi lại:
+
+Thời gian nén: ZIP nhanh nhất, RAR trung bình, 7Z lâu nhất.
+
+Dung lượng sau nén: 7Z nhỏ nhất, RAR trung bình, ZIP lớn nhất.
+
+Giải nén: ZIP nhanh nhất, RAR và 7Z chậm hơn nhưng ổn định.
+
+2. Phân tích
+
+ZIP: tốc độ nhanh, tương thích rộng, nén kém hơn.
+
+RAR: cân bằng giữa tỷ lệ nén và tốc độ, hỗ trợ chia nhỏ file, đặt mật khẩu.
+
+7Z: tỷ lệ nén cao nhất, nhưng nén/giải nén chậm hơn, ít phổ biến hơn.
+
+3. Lời khuyên
+
+Dữ liệu cần chia sẻ nhanh, phổ biến → ZIP.
+
+Dữ liệu lớn, cần bảo mật hoặc chia nhỏ → RAR.
+
+Dữ liệu văn bản, yêu cầu nén mạnh nhất → 7Z.

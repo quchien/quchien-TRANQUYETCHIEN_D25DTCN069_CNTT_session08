@@ -1,0 +1,41 @@
+1. Thực hành
+
+Chọn thư mục chứa: hình ảnh, video, tài liệu văn bản, file âm thanh.
+
+Nén bằng: Windows (ZIP), WinRAR (RAR), 7-Zip (7Z).
+
+Ghi nhận:
+
+Kích thước ban đầu: X MB.
+
+Sau nén: Windows ~Y MB, WinRAR ~Z MB, 7-Zip ~W MB (tùy file).
+
+2. Phân tích hiệu quả
+
+7-Zip (7Z): thường cho tỷ lệ nén tốt nhất, đặc biệt với văn bản và tài liệu.
+
+WinRAR (RAR): nén ổn định, hỗ trợ bảo mật, hiệu quả khá cao.
+
+Windows (ZIP): đơn giản nhưng tỷ lệ nén thấp hơn.
+
+3. Nhận xét theo loại file
+
+Văn bản (.docx, .txt, .pdf): nén mạnh nhất (giảm nhiều dung lượng).
+
+Ảnh và video (.jpg, .mp4): hầu như không giảm nhiều, vì đã được nén sẵn.
+
+Âm thanh (.mp3, .wav): nén ít, chỉ hiệu quả với file chưa nén (WAV).
+
+4. Giải thích
+
+Các định dạng đã nén sẵn (JPG, MP4, MP3) → không giảm thêm.
+
+Các định dạng chưa nén hoặc văn bản thô → giảm đáng kể.
+
+5. Kết luận
+
+7-Zip thường cho tỷ lệ nén tốt nhất.
+
+WinRAR tiện lợi, bảo mật tốt.
+
+Windows ZIP phù hợp khi cần nhanh và đơn giản.

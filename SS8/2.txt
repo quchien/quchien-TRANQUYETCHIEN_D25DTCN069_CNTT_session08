@@ -1,0 +1,37 @@
+1. Quy trình
+
+Sử dụng WinRAR để nén thư mục/tập tin.
+
+Thiết lập mật khẩu khi tạo file nén.
+
+Thử giải nén với mật khẩu đúng → thành công, mật khẩu sai → không giải nén được.
+
+2. Phương pháp bảo vệ dữ liệu
+
+Đặt mật khẩu cho file nén.
+
+Mã hóa tên tập tin trong file nén (tùy chọn của WinRAR).
+
+Kết hợp với nén chia nhỏ file để quản lý, truyền tải an toàn hơn.
+
+3. Tầm quan trọng của bảo mật dữ liệu
+
+Ngăn chặn rò rỉ thông tin nhạy cảm trong môi trường làm việc.
+
+Bảo vệ tài liệu nội bộ, dữ liệu khách hàng, thông tin cá nhân.
+
+Tránh nguy cơ mất mát dữ liệu khi chia sẻ qua email, USB, mạng Internet.
+
+4. Cách bảo vệ thông tin nhạy cảm
+
+Luôn đặt mật khẩu mạnh (chữ hoa, thường, số, ký tự đặc biệt).
+
+Mã hóa nội dung và không lưu mật khẩu trong file.
+
+Kết hợp với các biện pháp khác: sao lưu dữ liệu, phân quyền truy cập, dùng phần mềm diệt virus.
+
+5. Kết luận
+
+WinRAR không chỉ nén mà còn giúp bảo mật dữ liệu hiệu quả.
+
+Bảo vệ thông tin nhạy cảm là yêu cầu quan trọng trong môi trường làm việc chuyên nghiệp.

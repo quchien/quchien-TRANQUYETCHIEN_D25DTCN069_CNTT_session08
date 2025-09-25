@@ -1,0 +1,31 @@
+1. Quy trình
+
+Nén: Chuột phải thư mục → Send to → Compressed (zipped) folder → tạo file .zip.
+
+Giải nén: Chuột phải file .zip → Extract All… → chọn nơi lưu → Extract.
+
+2. So sánh
+
+Windows (.zip): có sẵn, dễ dùng, tốc độ nhanh, chỉ hỗ trợ ZIP, ít tính năng.
+
+WinRAR/7-Zip: hỗ trợ nhiều định dạng (RAR, 7Z…), tỷ lệ nén cao, có mật khẩu, chia nhỏ file, cần cài thêm.
+
+3. Tác dụng
+
+Giảm dung lượng, tiết kiệm bộ nhớ.
+
+Gom nhiều tệp thành một, dễ chia sẻ.
+
+Tăng bảo mật (khi dùng phần mềm chuyên dụng).
+
+4. Hiệu quả
+
+Windows: giảm 10–30%.
+
+WinRAR/7-Zip: giảm 30–70% (tùy loại file).
+
+5. Kết luận
+
+Windows phù hợp nhu cầu cơ bản.
+
+WinRAR/7-Zip tiện lợi hơn cho nén mạnh và nhiều tính năng.
